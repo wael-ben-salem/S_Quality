@@ -1,0 +1,30 @@
+# Environnement virtuel
+S_quality/
+
+# Datasets
+data/*
+
+# Garder seulement le README
+!data/README.md
+
+# Modèles entraînés
+models/
+
+# Sorties générées
+outputs/
+
+# Rapports générés
+reports/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example

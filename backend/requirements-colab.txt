@@ -1,0 +1,16 @@
+# Crée requirements-colab.txt (pour installation dans Colab)
+cat > requirements-colab.txt << 'EOF'
+pandas numpy scipy scikit-learn
+xgboost lightgbm
+prophet statsmodels
+sentence-transformers transformers
+shap lime
+opencv-python
+matplotlib seaborn plotly
+tensorflow>=2.13.0
+torch torchvision
+ultralytics  # YOLOv8
+ctgan  # GAN
+dowhy  # Causal inference
+scikit-optimize  # Bayesian optimization
+EOF

@@ -1,0 +1,43 @@
+# Crée backend/requirements.txt
+cat > backend/requirements.txt << 'EOF'
+# Core
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+redis==5.0.1
+python-multipart==0.0.6
+
+# Data
+pandas==2.1.3
+numpy==1.24.3
+scipy==1.11.4
+
+# ML base
+scikit-learn==1.3.2
+xgboost==2.0.2
+lightgbm==4.1.0
+
+# Time series
+prophet==1.1.5
+statsmodels==0.14.0
+
+# NLP
+sentence-transformers==2.2.2
+transformers==4.36.0
+
+# Explainability
+shap==0.43.0
+lime==0.2.0.1
+
+# Drift detection
+evidently==0.4.0
+
+# Data quality
+great-expectations==0.18.0
+
+# Utils
+python-dotenv==1.0.0
+joblib==1.3.2
+EOF
